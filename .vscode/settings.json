@@ -1,0 +1,20 @@
+{
+  "httpyac.environmentStatusBarItemDefaultBackground": "warning",
+  "httpyac.generateCodeTargetOutput": "window",
+  "httpyac.logRequest": true,
+  "httpyac.logResetOutputchannel": false,
+  "httpyac.codelens": {
+    "clearHistory": true,
+    "generateCode": true,
+    "generateCodeSelectLanguage": true,
+    "resetEnvironment": true,
+    "saveResponse": true,
+    "sendAll": true,
+    "sendRepeat": true,
+    "sendSelected": true,
+    "validateVariables": true,
+    "showVariables": true,
+    "showResponse": true,
+    "showResponseHeaders": true
+  }
+}
