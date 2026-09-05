@@ -27,7 +27,7 @@ export class UsersController {
   }
   @Post()
   public createUser(
-    @Body(new ValidationPipe()) request: CreateUserDto,~
+    @Body(new ValidationPipe()) request: CreateUserDto,
   ) {
     console.log(request);
     return 'you sent a post request to users endpoint';
